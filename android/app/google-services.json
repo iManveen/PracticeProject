@@ -1,0 +1,91 @@
+{
+  "project_info": {
+    "project_number": "35400363331",
+    "firebase_url": "https://metafit-e1ab8-default-rtdb.firebaseio.com",
+    "project_id": "metafit-e1ab8",
+    "storage_bucket": "metafit-e1ab8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:35400363331:android:bcd2780829aeae7f7253f6",
+        "android_client_info": {
+          "package_name": "com.metafit.brand"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "35400363331-oolos71hm2fvo3ulojqa7m3qf6uj363f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-DdrEMAIu_5r9WyAiMBD8IiLpkZGS8gc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "35400363331-oolos71hm2fvo3ulojqa7m3qf6uj363f.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "35400363331-5ems4m7bi1l2hu6pmiie9qndsgl97maj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.metafit.io"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:35400363331:android:b8877243532fe8157253f6",
+        "android_client_info": {
+          "package_name": "com.metafit.io"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "35400363331-1srh3ugg93172b30375nghrbc2e4brq7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.metafit.io",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "35400363331-oolos71hm2fvo3ulojqa7m3qf6uj363f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-DdrEMAIu_5r9WyAiMBD8IiLpkZGS8gc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "35400363331-oolos71hm2fvo3ulojqa7m3qf6uj363f.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "35400363331-5ems4m7bi1l2hu6pmiie9qndsgl97maj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.metafit.io"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
