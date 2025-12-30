@@ -1,4 +1,4 @@
-package com.practiceproject
+package com.metafit.brand
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

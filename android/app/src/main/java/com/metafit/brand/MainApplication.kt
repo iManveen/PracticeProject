@@ -1,4 +1,4 @@
-package com.practiceproject
+package com.metafit.brand
 
 import android.app.Application
 import com.facebook.react.PackageList
