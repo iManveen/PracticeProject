@@ -3,6 +3,8 @@ import React, { useEffect } from 'react'
 import SplashScreen from 'react-native-splash-screen';
 import { PermissionsAndroid } from 'react-native';
 import messaging from '@react-native-firebase/messaging';
+import notifee, { AndroidImportance } from '@notifee/react-native';
+
 
 const App = () => {
   useEffect(() => {
@@ -10,6 +12,14 @@ const App = () => {
       SplashScreen.hide();
     }, 2000);
   }, []);
+  const createChannel = async () => {
+  await notifee.createChannel({
+    id: 'default',
+    name: 'Default Channel',
+    importance: AndroidImportance.HIGH,
+  });
+};
+
 
   const requestPermission = async () => {
     try {
@@ -57,7 +67,9 @@ const requestToken= async()=>{
     }
 
   }, []);
- useEffect(() => {
+useEffect(() => {
+  createChannel(); // Android only but safe for iOS
+
   const unsubscribe = messaging().onMessage(async remoteMessage => {
     const title =
       remoteMessage.data?.title ||
@@ -69,17 +81,35 @@ const requestToken= async()=>{
       remoteMessage.notification?.body ||
       '';
 
-    Alert.alert(title, body);
+    await notifee.displayNotification({
+      title,
+      body,
+      android: {
+        channelId: 'default',
+        importance: AndroidImportance.HIGH,
+        pressAction: {
+          id: 'default',
+        },
+      },
+      ios: {
+        foregroundPresentationOptions: {
+          alert: true,
+          badge: true,
+          sound: true,
+        },
+      },
+    });
   });
 
   return unsubscribe;
 }, []);
 
 
+
   return (
     <View>
       <Text>App</Text>
-      <Text>App</Text>
+      <Text>App12</Text>
 
     </View>
   )
